@@ -17,3 +17,9 @@ obj/
 # Biometric reference data must never be committed or served.
 **/wwwroot/uploads/biometrics/
 **/App_Data/Biometrics/
+
+# Generated test output
+qa-reports/
+.face-test-output/
+.registration-build/
+TestResults/

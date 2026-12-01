@@ -37,9 +37,9 @@ public sealed class BrowserReleaseTests(ITestOutputHelper output)
         var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
         Assert.Equal(catalog, db.Database.GetDbConnection().Database);
         var root = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../../.."));
-        var script = Path.Combine(root, "qa-reports", "phase4-browser.mjs");
+        var script = Path.Combine(root, "SourcingTenderSystem", "SourcingTenderSystem.SecurityTests", "browser", "phase4-browser.mjs");
         var evidence = Environment.GetEnvironmentVariable("STMS_BROWSER_EVIDENCE_DIR") ??
-            Path.Combine(root, "qa-reports", "phase4-browser-evidence");
+            Path.Combine(root, "TestResults", "browser");
         Assert.True(File.Exists(script), script);
         try
         {
